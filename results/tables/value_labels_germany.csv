@@ -1,0 +1,54 @@
+source,variable,code,label
+WVS,S003,276.0,Germany
+WVS,S017,1.0,No weighting
+WVS,S020,1997.0,1997
+WVS,S020,2006.0,2006
+WVS,S020,2013.0,2013
+WVS,S020,2018.0,2018
+WVS,F025,0.0,Do not belong to a denomination
+WVS,F025,1.0,Roman Catholic
+WVS,F025,2.0,Protestant
+WVS,F025,3.0,Orthodox (Russian/Greek/etc.)
+WVS,F025,4.0,Jew
+WVS,F025,5.0,Muslim
+WVS,F025,6.0,Hindu
+WVS,F025,7.0,Buddhist
+WVS,F025,8.0,Other Christian (Evangelical/Pentecostal/Fee church/etc.)
+WVS,F025,9.0,Other
+WVS,F028,1.0,More than once a week
+WVS,F028,2.0,Once a week
+WVS,F028,3.0,Once a month
+WVS,F028,4.0,Only on special holy days/Christmas/Easter days
+WVS,F028,6.0,Once a year
+WVS,F028,7.0,Less often
+WVS,F028,8.0,Never practically never
+WVS,F050,0.0,No
+WVS,F050,1.0,Yes
+WVS,F063,1.0,Not at all important
+WVS,F063,2.0,2
+WVS,F063,3.0,3
+WVS,F063,4.0,4
+WVS,F063,5.0,5
+WVS,F063,6.0,6
+WVS,F063,7.0,7
+WVS,F063,8.0,8
+WVS,F063,9.0,9
+WVS,F063,10.0,Very important
+WVS,X048WVS,276001.0,DE: DEF0 Schleswig-Holstein
+WVS,X048WVS,276002.0,DE: DE60 Hamburg
+WVS,X048WVS,276003.0,DE: DE90 Niedersachsen
+WVS,X048WVS,276004.0,DE: DE50 Bremen
+WVS,X048WVS,276005.0,DE: DEA0 Nordrhein-Westfalen
+WVS,X048WVS,276006.0,DE: DE70 Hessen
+WVS,X048WVS,276007.0,DE: DEB0 Rheinland-Pfalz
+WVS,X048WVS,276008.0,DE: DE10 Baden-Wurttemberg
+WVS,X048WVS,276009.0,DE: DE20 Bayern
+WVS,X048WVS,276010.0,DE: DEC0 Saarland
+WVS,X048WVS,276011.0,DE: DE30 Berlin
+WVS,X048WVS,276012.0,DE: DE40 Brandenburg
+WVS,X048WVS,276013.0,DE: DE80 Mecklenburg-Vorpommern
+WVS,X048WVS,276014.0,DE: DED0 Sachsen
+WVS,X048WVS,276015.0,DE: DEE0 Sachsen-Anhalt
+WVS,X048WVS,276016.0,DE: DEG0 Thueringen
+WVS,X048WVS,276019.0,DE: West-Berlin
+WVS,X048WVS,276020.0,DE: Ost-Berlin
